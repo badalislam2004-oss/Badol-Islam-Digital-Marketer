@@ -110,15 +110,21 @@ function BrandLogo() {
   return (
     <span className="brand-lockup" aria-label="Badal Islam">
       <svg className="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-        <defs>
-          <linearGradient id="brand-green" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#31dc72" />
-            <stop offset="1" stopColor="#159447" />
-          </linearGradient>
-        </defs>
-        <path d="M32 4 54 16.5v31L32 60 10 47.5v-31Z" fill="url(#brand-green)" />
-        <path d="M24.5 20.2h8.2c5.8 0 9.4 2.7 9.4 7.2 0 3.1-1.7 5.3-4.5 6.3 3.8 1 6.1 3.5 6.1 7.1 0 5.1-4.2 8.1-10.8 8.1h-8.4Zm6.2 5v7.1h2.1c2.4 0 3.7-1.2 3.7-3.6 0-2.3-1.4-3.5-3.8-3.5Zm0 12v7.2h2.8c2.7 0 4.3-1.3 4.3-3.6 0-2.4-1.6-3.6-4.5-3.6Z" fill="#fff" />
+        <text
+          x="2"
+          y="49"
+          fill="#2f4d5f"
+          fontFamily="Georgia, 'Times New Roman', serif"
+          fontSize="54"
+          fontStyle="italic"
+          fontWeight="700"
+          letterSpacing="-6"
+        >
+          BI
+        </text>
+        <path d="M8 55c11-7 24-7 46 1" fill="none" stroke="#2f4d5f" strokeWidth="2" strokeLinecap="round" />
       </svg>
+      <span className="brand-name">BADAL ISLAM</span>
     </span>
   );
 }
