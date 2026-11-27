@@ -108,22 +108,30 @@ function LinkedInIcon({ size = 16 }: { size?: number }) {
 
 function BrandLogo() {
   return (
-    <span className="brand-lockup" aria-label="Badal Islam">
-      <svg className="brand-mark" viewBox="0 0 64 58" aria-hidden="true">
+    <span className="brand-lockup">
+      <svg className="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="lgh" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#059669" />
+            <stop offset="1" stopColor="#84cc16" />
+          </linearGradient>
+        </defs>
+        <path d="M24 3l18 10.5v21L24 45 6 34.5v-21z" fill="url(#lgh)" />
+        <path d="M24 3l18 10.5L24 24 6 13.5z" fill="#fff" opacity=".28" />
+        <path d="M6 13.5L24 24v21L6 34.5z" fill="#000" opacity=".12" />
         <text
-          x="10"
-          y="49"
-          fill="#2f4d5f"
-          fontFamily="Georgia, 'Times New Roman', serif"
-          fontSize="52"
-          fontStyle="italic"
-          fontWeight="700"
+          x="24"
+          y="33"
+          textAnchor="middle"
+          fontFamily="system-ui,sans-serif"
+          fontWeight="800"
+          fontSize="19"
+          fill="#fff"
         >
           B
         </text>
-        <path d="M9 49c10-4 21-3 32 2" fill="none" stroke="#2f4d5f" strokeWidth="1.5" strokeLinecap="round" />
       </svg>
-      <span className="brand-name">BADAL ISLAM</span>
+      <span className="brand-name">Md. Badal Islam</span>
     </span>
   );
 }
