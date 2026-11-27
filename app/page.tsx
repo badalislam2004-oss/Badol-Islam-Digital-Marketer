@@ -106,6 +106,23 @@ function LinkedInIcon({ size = 16 }: { size?: number }) {
   );
 }
 
+function BrandLogo() {
+  return (
+    <span className="brand-lockup" aria-label="Badal Islam">
+      <svg className="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="brand-green" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+            <stop stopColor="#31dc72" />
+            <stop offset="1" stopColor="#159447" />
+          </linearGradient>
+        </defs>
+        <path d="M32 4 54 16.5v31L32 60 10 47.5v-31Z" fill="url(#brand-green)" />
+        <path d="M24.5 20.2h8.2c5.8 0 9.4 2.7 9.4 7.2 0 3.1-1.7 5.3-4.5 6.3 3.8 1 6.1 3.5 6.1 7.1 0 5.1-4.2 8.1-10.8 8.1h-8.4Zm6.2 5v7.1h2.1c2.4 0 3.7-1.2 3.7-3.6 0-2.3-1.4-3.5-3.8-3.5Zm0 12v7.2h2.8c2.7 0 4.3-1.3 4.3-3.6 0-2.4-1.6-3.6-4.5-3.6Z" fill="#fff" />
+      </svg>
+    </span>
+  );
+}
+
 export default function PortfolioPage() {
   const [activePage, setActivePage] = useState<PageId>("home");
   const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
@@ -220,31 +237,7 @@ export default function PortfolioPage() {
         <div className="wrap">
           <nav>
             <a className="logo" href="#home" onClick={(e) => { e.preventDefault(); navigateTo("home"); }}>
-              <svg viewBox="0 0 48 48" width="32" height="32" aria-hidden="true">
-                <defs>
-                  <linearGradient id="lgh" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stopColor="#059669" />
-                    <stop offset="1" stopColor="#84cc16" />
-                  </linearGradient>
-                </defs>
-                <path d="M24 3l18 10.5v21L24 45 6 34.5v-21z" fill="url(#lgh)" />
-                <path d="M24 3l18 10.5L24 24 6 13.5z" fill="#fff" opacity=".28" />
-                <path d="M6 13.5L24 24v21L6 34.5z" fill="#000" opacity=".12" />
-                <text
-                  x="24"
-                  y="33"
-                  textAnchor="middle"
-                  fontFamily="system-ui,sans-serif"
-                  fontWeight="800"
-                  fontSize="19"
-                  fill="#fff"
-                >
-                  B
-                </text>
-              </svg>
-              <span>
-                Md. Badal Islam
-              </span>
+              <BrandLogo />
             </a>
             <ul>
               <li>
