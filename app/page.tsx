@@ -109,20 +109,19 @@ function LinkedInIcon({ size = 16 }: { size?: number }) {
 function BrandLogo() {
   return (
     <span className="brand-lockup" aria-label="Badal Islam">
-      <svg className="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+      <svg className="brand-mark" viewBox="0 0 64 58" aria-hidden="true">
         <text
-          x="2"
+          x="10"
           y="49"
           fill="#2f4d5f"
           fontFamily="Georgia, 'Times New Roman', serif"
-          fontSize="54"
+          fontSize="52"
           fontStyle="italic"
           fontWeight="700"
-          letterSpacing="-6"
         >
-          BI
+          B
         </text>
-        <path d="M8 55c11-7 24-7 46 1" fill="none" stroke="#2f4d5f" strokeWidth="2" strokeLinecap="round" />
+        <path d="M9 49c10-4 21-3 32 2" fill="none" stroke="#2f4d5f" strokeWidth="1.5" strokeLinecap="round" />
       </svg>
       <span className="brand-name">BADAL ISLAM</span>
     </span>
