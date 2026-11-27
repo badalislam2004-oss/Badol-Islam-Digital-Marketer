@@ -119,17 +119,11 @@ function BrandLogo() {
         <path d="M24 3l18 10.5v21L24 45 6 34.5v-21z" fill="url(#lgh)" />
         <path d="M24 3l18 10.5L24 24 6 13.5z" fill="#fff" opacity=".28" />
         <path d="M6 13.5L24 24v21L6 34.5z" fill="#000" opacity=".12" />
-        <text
-          x="24"
-          y="33"
-          textAnchor="middle"
-          fontFamily="system-ui,sans-serif"
-          fontWeight="800"
-          fontSize="19"
+        <path
+          fillRule="evenodd"
+          d="M34 12c1-2 0-4-1-4 1 4-2 6-5 8-3 1-7-1-10-3-3-2-6-1-6 1 0 2 2 3 3 3-1-2 1-3 3-2 3 2 6 3 9 2-2 2-3 4-3 7v5c0 3-3 6-7 9 4-2 9-2 13 1l3 2 3-2c3-2 5-5 4-8-1-2-3-3-6-4 4-1 6-3 6-6 0-3-1-5-4-8Zm-5 7c3-2 6-1 6 2 0 2-3 4-7 5v-4c0-1 0-2 1-3Zm1 10c4-1 7 0 7 3 0 2-2 4-4 5-2-2-5-3-8-3 2-1 4-3 5-5Z"
           fill="#fff"
-        >
-          B
-        </text>
+        />
       </svg>
       <span className="brand-name">Md. Badal Islam</span>
     </span>
